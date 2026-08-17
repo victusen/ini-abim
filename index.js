@@ -14,6 +14,8 @@ function onScroll() {
     }
 }
 
+const webSocket = new WebSocket('ws://localhost:8080');
+
 window.addEventListener('scroll', onScroll, { passive: true });
 
 //  Active nav link on scroll 
